@@ -18,8 +18,6 @@ Frontend: React.js
 Monitoring: Uptime Kuma
 
 📸 Project Documentation & Screenshots
-Phase 1: Jenkins Automation & CI/CD Logic
-Jenkins Access & Configuration
 
 Screenshot 1:Jenkins Login Page
 <img width="1919" height="1025" alt="1_Jenkins_Login" src="https://github.com/user-attachments/assets/e2a8080b-f5a7-4846-926d-4018bedf862c" />
@@ -33,21 +31,21 @@ Screenshot 3:Jenkins Pipeline Script
 Screenshot 4: Jenkins Execute Step Commands (Stage View)
 <img width="1919" height="1025" alt="4_Jenkins_Success_Pipeline" src="https://github.com/user-attachments/assets/a1956211-01c9-4b6a-adeb-e4b89e285532" />
 
-Phase 2: AWS Cloud Infrastructure
+
 Screenshot 5: AWS EC2-Console
 <img width="1919" height="1030" alt="5_AWS_EC2_Running" src="https://github.com/user-attachments/assets/9c0ff771-8bb0-4287-a7f8-3feb65980766" />
 
 Screenshot 6: Security Group (SG) Configs
 <img width="1919" height="1034" alt="6_AWS_Security_Group_Rules" src="https://github.com/user-attachments/assets/9a5f55da-bead-4fba-a723-0ae2d2fe1539" />
 
-Phase 3: Docker Registry & Security
+
 Screenshot 7: Docker Hub Development Repository (Public)
 <img width="1919" height="1031" alt="7_DockerHub_Dev_Public" src="https://github.com/user-attachments/assets/f162f87e-f4c2-4da7-821e-9a8f6bf52fad" />
 
 Screenshot 8: Docker Hub Production Repository (Private)
 <img width="1919" height="1024" alt="8_DockerHub_Prod_Private" src="https://github.com/user-attachments/assets/f0e5314d-0355-4edf-a2e5-1d395f5aa06a" />
 
-Phase 4: Live Deployment & Monitoring
+
 Screenshot 9: Deployed Site Page
 <img width="1919" height="1079" alt="9_Live_React_App" src="https://github.com/user-attachments/assets/6f0f382b-b9f5-492d-a4e7-a87a6c355226" />
 
